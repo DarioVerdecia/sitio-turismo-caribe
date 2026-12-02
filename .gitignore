@@ -1,0 +1,5 @@
+# El video original exportado de InShot (vertical, con barras negras) no se publica;
+# el que se usa es assets/video/promo.mp4 (ya recortado).
+InShot_*.mp4
+node_modules/
+*.log
