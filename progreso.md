@@ -131,3 +131,10 @@ En la misma red local (misma wifi) se puede entrar con `http://IP-DE-LA-PC:3000`
 - Intento de crearlo con el conector de GitHub: error 403 (la integración no tiene permiso para crear repositorios). No se usó la credencial guardada de git para llamar a la API.
 - Falta: (1) crear el repositorio vacío y público en github.com/new con ese nombre, sin README, sin .gitignore y sin licencia; (2) `git push -u origin main` (git ya tiene una credencial de github.com guardada en Windows); (3) Settings, Pages, rama `main`, carpeta `/ (root)`; (4) probar el enlace desde el celular.
 - Subida (2026-12-02): git push de todo junto falló dos veces (conexión reiniciada y error 408 por tiempo agotado; el paquete pesa 11 MB). Se separó en dos commits para subir primero lo liviano.
+
+## Publicación: actualización (2026-12-02, tarde)
+
+- El repositorio `DarioVerdecia/sitio-turismo-caribe` ya existe y la rama `main` está subida (commit `13852a7`).
+- La subida desde esta laptop va a unos 26 KB/s; GitHub corta (error 408 / conexión reiniciada) los envíos que tardan más de ~60 s. Por eso el video publicado es la versión LIVIANA: `assets/video/promo.mp4` (640x346, 1 MB). Los videos de mayor calidad se guardan localmente y NO están en git: `assets/video/promo-medio.mp4` (960x518, 4,2 MB) y `assets/video/promo-hd.mp4` (1080x582, 10,7 MB).
+- Para publicar un video de mejor calidad: en github.com, repositorio, Add file, Upload files, subir el archivo ya renombrado como `promo.mp4` dentro de `assets/video/` (la subida por el navegador no tiene el límite de ~60 s). Después hacer `git pull` aquí para no perder la sincronía.
+- Pendiente: activar Pages (Settings, Pages, rama `main`, carpeta `/ (root)`) si aún no está activo, y probar la dirección `https://DarioVerdecia.github.io/sitio-turismo-caribe/` desde un celular.
